@@ -1,0 +1,26 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="85" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="512" y2="512">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Grid Lines -->
+  <line x1="203" y1="128" x2="203" y2="384" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <line x1="309" y1="128" x2="309" y2="384" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <line x1="128" y1="203" x2="384" y2="203" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <line x1="128" y1="309" x2="384" y2="309" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- X Mark (Top Left) -->
+  <line x1="148" y1="148" x2="188" y2="188" stroke="#FF6B6B" stroke-width="16" stroke-linecap="round"/>
+  <line x1="188" y1="148" x2="148" y2="188" stroke="#FF6B6B" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- O Mark (Top Right) -->
+  <circle cx="346" cy="165" r="28" fill="none" stroke="#4ECDC4" stroke-width="16"/>
+
+  <!-- X Mark (Center) -->
+  <line x1="233" y1="233" x2="279" y2="279" stroke="#FF6B6B" stroke-width="16" stroke-linecap="round"/>
+  <line x1="279" y1="233" x2="233" y2="279" stroke="#FF6B6B" stroke-width="16" stroke-linecap="round"/>
+</svg>
