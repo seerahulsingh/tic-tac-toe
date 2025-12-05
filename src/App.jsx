@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import InstallPrompt from './components/InstallPrompt';
 
 const WINNING_COMBINATIONS = [
   [0, 1, 2], [3, 4, 5], [6, 7, 8],
@@ -405,6 +406,9 @@ export default function TicTacToe() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 flex flex-col items-center justify-center p-4 overflow-hidden">
+      {/* Install Prompt */}
+      <InstallPrompt />
+
       {/* Animated background elements */}
       <div className="fixed inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 -left-20 w-72 h-72 bg-red-500/10 rounded-full blur-3xl animate-pulse" />
